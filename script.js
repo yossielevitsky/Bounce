@@ -122,39 +122,6 @@ document.addEventListener('DOMContentLoaded', () => {
         setCardState(card, willOpen);
       });
     });
-
-    // Unfold target section when clicking a quick-nav pill without modifying the URL hash
-    document.querySelectorAll('.service-nav-pill[href^="#"]').forEach(pill => {
-      pill.addEventListener('click', (e) => {
-        const hash = pill.getAttribute('href');
-        if (!hash || hash.length < 2) return;
-        const target = document.getElementById(hash.slice(1));
-        if (target && target.classList.contains('service-card')) {
-          e.preventDefault();
-
-          const header = document.getElementById('header');
-          const offset = (header ? header.offsetHeight : 86) + 24;
-          const prevOpen = Array.from(serviceCards).find(
-            card => card !== target && card.classList.contains('is-open')
-          );
-
-          let finalTop;
-          if (prevOpen) {
-            prevOpen.classList.add('no-transition');
-            prevOpen.classList.remove('is-open');
-            finalTop = target.getBoundingClientRect().top + window.pageYOffset - offset;
-            prevOpen.classList.add('is-open');
-            void prevOpen.offsetHeight;
-            prevOpen.classList.remove('no-transition');
-          } else {
-            finalTop = target.getBoundingClientRect().top + window.pageYOffset - offset;
-          }
-
-          setCardState(target, true);
-          window.scrollTo({ top: Math.max(0, finalTop), behavior: 'smooth' });
-        }
-      });
-    });
   }
 
   // Impact statistics count-up animation (impact.html)
