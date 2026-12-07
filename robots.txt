@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bounce-antwerp.org/sitemap.xml
+Sitemap: https://www.bounce-antwerp.org/sitemap.xml
