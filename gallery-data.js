@@ -132,7 +132,19 @@ const GALLERY_ALBUMS = {
   },
 
   // ==========================================
-  // Category 3: Chanuka and Purim Parties
+  // Category 3: Bounce Boys
+  // ==========================================
+  'bounce-boys-2026-2027': {
+    id: 'bounce-boys-2026-2027',
+    title: 'Bounce Boys 2026-2027',
+    category: 'bounce-boys',
+    categoryTitle: 'Bounce Boys',
+    color: 'green',
+    coverImage: 'images/outings.jpg'
+  },
+
+  // ==========================================
+  // Category 4: Chanuka and Purim Parties
   // ==========================================
   'chanuka-purim-2021-2022': {
     id: 'chanuka-purim-2021-2022',
@@ -184,7 +196,7 @@ const GALLERY_ALBUMS = {
   },
 
   // ==========================================
-  // Category 4: Mothers Events
+  // Category 5: Mothers Events
   // ==========================================
   'mothers-events-2023-2024': {
     id: 'mothers-events-2023-2024',
@@ -212,7 +224,7 @@ const GALLERY_ALBUMS = {
   },
 
   // ==========================================
-  // Category 5: Siblings Events
+  // Category 6: Siblings Events
   // ==========================================
   'siblings-events-2022-2023': {
     id: 'siblings-events-2022-2023',
@@ -256,7 +268,7 @@ const GALLERY_ALBUMS = {
   },
 
   // ==========================================
-  // Category 6: Shabbaton
+  // Category 7: Shabbaton
   // ==========================================
   'shabbaton-2024-2025': {
     id: 'shabbaton-2024-2025',
