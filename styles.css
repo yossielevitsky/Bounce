@@ -1251,16 +1251,6 @@ ul {
 /* --------------------------------------------------------------------------
    Services Page
    -------------------------------------------------------------------------- */
-.services-intro-text {
-  font-family: var(--font-body);
-  font-size: 17px;
-  line-height: 1.65;
-  color: var(--color-text);
-  max-width: 800px;
-  margin-top: -12px;
-  margin-bottom: 28px;
-}
-
 .services-list {
   display: flex;
   flex-direction: column;

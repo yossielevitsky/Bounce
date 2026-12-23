@@ -144,53 +144,53 @@ const GALLERY_ALBUMS = {
   },
 
   // ==========================================
-  // Category 4: Chanuka and Purim Parties
+  // Category 4: Family Events
   // ==========================================
   'chanuka-purim-2021-2022': {
     id: 'chanuka-purim-2021-2022',
-    title: 'Chanuka & Purim 2021-2022',
+    title: 'Family Events 2021-2022',
     category: 'chanuka-purim',
-    categoryTitle: 'Chanuka & Purim Parties',
+    categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/WhatsApp%20Image%202026-06-29%20at%2013.11.01%20(1).jpeg'
   },
   'chanuka-purim-2022-2023': {
     id: 'chanuka-purim-2022-2023',
-    title: 'Chanuka & Purim 2022-2023',
+    title: 'Family Events 2022-2023',
     category: 'chanuka-purim',
-    categoryTitle: 'Chanuka & Purim Parties',
+    categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/activities.jpg'
   },
   'chanuka-purim-2023-2024': {
     id: 'chanuka-purim-2023-2024',
-    title: 'Chanuka & Purim 2023-2024',
+    title: 'Family Events 2023-2024',
     category: 'chanuka-purim',
-    categoryTitle: 'Chanuka & Purim Parties',
+    categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/1752104826202%20(1).jpg'
   },
   'chanuka-purim-2024-2025': {
     id: 'chanuka-purim-2024-2025',
-    title: 'Chanuka & Purim 2024-2025',
+    title: 'Family Events 2024-2025',
     category: 'chanuka-purim',
-    categoryTitle: 'Chanuka & Purim Parties',
+    categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/outings.jpg'
   },
   'chanuka-purim-2025-2026': {
     id: 'chanuka-purim-2025-2026',
-    title: 'Chanuka & Purim 2025-2026',
+    title: 'Family Events 2025-2026',
     category: 'chanuka-purim',
-    categoryTitle: 'Chanuka & Purim Parties',
+    categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/1790774764195.jpg'
   },
   'chanuka-purim-2026-2027': {
     id: 'chanuka-purim-2026-2027',
-    title: 'Chanuka & Purim 2026-2027',
+    title: 'Family Events 2026-2027',
     category: 'chanuka-purim',
-    categoryTitle: 'Chanuka & Purim Parties',
+    categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/WhatsApp%20Image%202026-06-29%20at%2013.11.01.jpeg'
   },
