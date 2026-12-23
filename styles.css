@@ -1248,6 +1248,17 @@ ul {
   letter-spacing: 0.3px;
 }
 
+@media (max-width: 480px) {
+  .album-ribbon {
+    padding: 8px 6px;
+  }
+
+  .album-title {
+    font-size: 13px;
+    letter-spacing: 0.1px;
+  }
+}
+
 /* --------------------------------------------------------------------------
    Services Page
    -------------------------------------------------------------------------- */

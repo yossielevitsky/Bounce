@@ -146,53 +146,101 @@ const GALLERY_ALBUMS = {
   // ==========================================
   // Category 4: Family Events
   // ==========================================
-  'chanuka-purim-2021-2022': {
-    id: 'chanuka-purim-2021-2022',
-    title: 'Family Events 2021-2022',
-    category: 'chanuka-purim',
+  'chanuka-2021-2022': {
+    id: 'chanuka-2021-2022',
+    title: 'Chanuka 2021-2022',
+    category: 'family-events',
     categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/WhatsApp%20Image%202026-06-29%20at%2013.11.01%20(1).jpeg'
   },
-  'chanuka-purim-2022-2023': {
-    id: 'chanuka-purim-2022-2023',
-    title: 'Family Events 2022-2023',
-    category: 'chanuka-purim',
+  'purim-2021-2022': {
+    id: 'purim-2021-2022',
+    title: 'Purim 2021-2022',
+    category: 'family-events',
+    categoryTitle: 'Family Events',
+    color: 'orange',
+    coverImage: 'images/volunteer.jpg'
+  },
+  'chanuka-2022-2023': {
+    id: 'chanuka-2022-2023',
+    title: 'Chanuka 2022-2023',
+    category: 'family-events',
     categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/activities.jpg'
   },
-  'chanuka-purim-2023-2024': {
-    id: 'chanuka-purim-2023-2024',
-    title: 'Family Events 2023-2024',
-    category: 'chanuka-purim',
+  'purim-2022-2023': {
+    id: 'purim-2022-2023',
+    title: 'Purim 2022-2023',
+    category: 'family-events',
+    categoryTitle: 'Family Events',
+    color: 'orange',
+    coverImage: 'images/WhatsApp%20Image%202026-06-29%20at%2013.11.02%20(1).jpeg'
+  },
+  'chanuka-2023-2024': {
+    id: 'chanuka-2023-2024',
+    title: 'Chanuka 2023-2024',
+    category: 'family-events',
     categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/1752104826202%20(1).jpg'
   },
-  'chanuka-purim-2024-2025': {
-    id: 'chanuka-purim-2024-2025',
-    title: 'Family Events 2024-2025',
-    category: 'chanuka-purim',
+  'purim-2023-2024': {
+    id: 'purim-2023-2024',
+    title: 'Purim 2023-2024',
+    category: 'family-events',
+    categoryTitle: 'Family Events',
+    color: 'orange',
+    coverImage: 'images/about-bounce.jpeg'
+  },
+  'chanuka-2024-2025': {
+    id: 'chanuka-2024-2025',
+    title: 'Chanuka 2024-2025',
+    category: 'family-events',
     categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/outings.jpg'
   },
-  'chanuka-purim-2025-2026': {
-    id: 'chanuka-purim-2025-2026',
-    title: 'Family Events 2025-2026',
-    category: 'chanuka-purim',
+  'purim-2024-2025': {
+    id: 'purim-2024-2025',
+    title: 'Purim 2024-2025',
+    category: 'family-events',
+    categoryTitle: 'Family Events',
+    color: 'orange',
+    coverImage: 'images/WhatsApp%20Image%202026-09-03%20at%2020.31.53.jpeg'
+  },
+  'chanuka-2025-2026': {
+    id: 'chanuka-2025-2026',
+    title: 'Chanuka 2025-2026',
+    category: 'family-events',
     categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/1790774764195.jpg'
   },
-  'chanuka-purim-2026-2027': {
-    id: 'chanuka-purim-2026-2027',
-    title: 'Family Events 2026-2027',
-    category: 'chanuka-purim',
+  'purim-2025-2026': {
+    id: 'purim-2025-2026',
+    title: 'Purim 2025-2026',
+    category: 'family-events',
+    categoryTitle: 'Family Events',
+    color: 'orange',
+    coverImage: 'images/support.png'
+  },
+  'chanuka-2026-2027': {
+    id: 'chanuka-2026-2027',
+    title: 'Chanuka 2026-2027',
+    category: 'family-events',
     categoryTitle: 'Family Events',
     color: 'orange',
     coverImage: 'images/WhatsApp%20Image%202026-06-29%20at%2013.11.01.jpeg'
+  },
+  'purim-2026-2027': {
+    id: 'purim-2026-2027',
+    title: 'Purim 2026-2027',
+    category: 'family-events',
+    categoryTitle: 'Family Events',
+    color: 'orange',
+    coverImage: 'images/activities.jpg'
   },
 
   // ==========================================
@@ -268,30 +316,39 @@ const GALLERY_ALBUMS = {
   },
 
   // ==========================================
-  // Category 7: Shabbaton
+  // Category 7: Respite Weekends
   // ==========================================
-  'shabbaton-2024-2025': {
-    id: 'shabbaton-2024-2025',
-    title: 'Shabbaton 2024-2025',
-    category: 'shabbaton',
-    categoryTitle: 'Shabbaton',
+  'respite-weekends-2024-2025': {
+    id: 'respite-weekends-2024-2025',
+    cloudinaryTags: ['respite-weekends-2024-2025', 'shabbaton-2024-2025'],
+    title: 'Respite Weekends 2024-2025',
+    category: 'respite-weekends',
+    categoryTitle: 'Respite Weekends',
     color: 'blue',
     coverImage: 'images/activities.jpg'
   },
-  'shabbaton-2025-2026': {
-    id: 'shabbaton-2025-2026',
-    title: 'Shabbaton 2025-2026',
-    category: 'shabbaton',
-    categoryTitle: 'Shabbaton',
+  'respite-weekends-2025-2026': {
+    id: 'respite-weekends-2025-2026',
+    cloudinaryTags: ['respite-weekends-2025-2026', 'shabbaton-2025-2026'],
+    title: 'Respite Weekends 2025-2026',
+    category: 'respite-weekends',
+    categoryTitle: 'Respite Weekends',
     color: 'blue',
     coverImage: 'images/1752104826202%20(1).jpg'
   },
-  'shabbaton-2026-2027': {
-    id: 'shabbaton-2026-2027',
-    title: 'Shabbaton 2026-2027',
-    category: 'shabbaton',
-    categoryTitle: 'Shabbaton',
+  'respite-weekends-2026-2027': {
+    id: 'respite-weekends-2026-2027',
+    cloudinaryTags: ['respite-weekends-2026-2027', 'shabbaton-2026-2027'],
+    title: 'Respite Weekends 2026-2027',
+    category: 'respite-weekends',
+    categoryTitle: 'Respite Weekends',
     color: 'blue',
     coverImage: 'images/WhatsApp%20Image%202026-06-29%20at%2013.11.01%20(1).jpeg'
   }
+};
+
+const GALLERY_ALBUM_ALIASES = {
+  'shabbaton-2024-2025': 'respite-weekends-2024-2025',
+  'shabbaton-2025-2026': 'respite-weekends-2025-2026',
+  'shabbaton-2026-2027': 'respite-weekends-2026-2027'
 };

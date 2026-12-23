@@ -233,7 +233,8 @@
     document.addEventListener('DOMContentLoaded', () => {
       // 1. Parse URL query params
       const urlParams = new URLSearchParams(window.location.search);
-      const albumId = urlParams.get('album');
+      const rawAlbumId = urlParams.get('album');
+      const albumId = (typeof GALLERY_ALBUM_ALIASES !== 'undefined' && GALLERY_ALBUM_ALIASES[rawAlbumId]) || rawAlbumId;
 
       const albumHeader = document.getElementById('albumHeader');
       const albumPhotosGrid = document.getElementById('albumPhotosGrid');
@@ -343,22 +344,28 @@
       async function loadAlbumPhotos() {
         let photos = [];
 
-        // 1. Try to fetch dynamic photo list from Cloudinary by tag (albumId)
+        // 1. Try to fetch dynamic photo list from Cloudinary by tag (albumId or fallback tags)
         if (GALLERY_CONFIG.cloudName) {
-          try {
-            const listUrl = `https://res.cloudinary.com/${GALLERY_CONFIG.cloudName}/image/list/${albumId}.json`;
-            const response = await fetch(listUrl);
-            if (response.ok) {
-              const data = await response.json();
-              if (data && data.resources && data.resources.length > 0) {
-                photos = data.resources.map(item => ({
-                  id: item.public_id,
-                  caption: (item.context && item.context.custom && item.context.custom.caption) || ''
-                }));
+          const tagsToTry = Array.isArray(album.cloudinaryTags) && album.cloudinaryTags.length > 0
+            ? album.cloudinaryTags
+            : [albumId];
+          for (const tag of tagsToTry) {
+            try {
+              const listUrl = `https://res.cloudinary.com/${GALLERY_CONFIG.cloudName}/image/list/${tag}.json`;
+              const response = await fetch(listUrl);
+              if (response.ok) {
+                const data = await response.json();
+                if (data && data.resources && data.resources.length > 0) {
+                  photos = data.resources.map(item => ({
+                    id: item.public_id,
+                    caption: (item.context && item.context.custom && item.context.custom.caption) || ''
+                  }));
+                  break;
+                }
               }
+            } catch (err) {
+              console.warn('Dynamic Cloudinary listing not available:', err);
             }
-          } catch (err) {
-            console.warn('Dynamic Cloudinary listing not available:', err);
           }
         }
 
